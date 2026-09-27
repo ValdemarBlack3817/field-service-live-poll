@@ -1,0 +1,19 @@
+# field-service-live-poll
+
+> Typed Python service that turns technician photo votes into dispatch follow-up
+
+## What this repository proves
+
+User outcome: Turns technician photo reviews into a visible dispatch decision and follow-up action.
+Use case: field-service safety poll
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: realtime.channel.create, realtime.token.issue, realtime.publish
+Runnable entry points: see README.md
+Verification sources: `test_field_poll.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
